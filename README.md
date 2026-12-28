@@ -5,7 +5,8 @@
 **Builder of interactive simulations, developer tools, AI utilities & mobile apps.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-EctoHuman-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/EctoHuman)
-[![Live Labs](https://img.shields.io/badge/STEM.LAB-Live_Demo-38bdf8?style=flat-square&logo=githubpages&logoColor=white)](https://ectohuman.github.io/stem-sims/)
+[![STEM.LAB](https://img.shields.io/badge/STEM.LAB-Live_Demo-38bdf8?style=flat-square&logo=githubpages&logoColor=white)](https://ectohuman.github.io/stem-sims/)
+[![Sandfall Engine](https://img.shields.io/badge/Sandfall-Live_Sandbox-f97316?style=flat-square&logo=githubpages&logoColor=white)](https://ectohuman.github.io/sandfall-engine/)
 
 </div>
 
@@ -39,8 +40,9 @@ I like turning technical ideas into clean, working software — from zero-depend
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
 | [**stem-sims**](https://github.com/EctoHuman/stem-sims) | **STEM.LAB** — 7 interactive, zero-dependency Physics, Chemistry & Calculus simulations designed to run live or 100% offline. | `HTML5` `Canvas` `JS` | [Live Demo](https://ectohuman.github.io/stem-sims/) |
+| [**sandfall-engine**](https://github.com/EctoHuman/sandfall-engine) | Falling-sand physics & cellular automata engine with 12 reacting elements, deterministic PRNG, presets & Vitest suite. | `TypeScript` `Vite` `Vitest` | [Live Demo](https://ectohuman.github.io/sandfall-engine/) |
 
-*More flagship projects across Python scientific computing, AI/LLM tooling, CLI utilities, creative coding, and Kotlin/Android are actively being built and added here.*
+*More flagship projects across Python scientific computing, AI/LLM tooling, CLI utilities, and Kotlin/Android are actively being built.*
 
 ---
 
